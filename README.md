@@ -1,0 +1,2 @@
+# TrigMaze
+Media Pembelajaran interaktif
